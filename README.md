@@ -1,190 +1,60 @@
-🌌 Eco IA
-Sistema de Clareza Cognitiva
-Uma IA que pensa como você, estruturada como seu espelho mental
+# EcoIA
 
-🚀 Live em Produção: eco-ia-ruddy.vercel.app
+> **Estado: EM CONSTRUÇÃO · PRAZO INDEFINIDO · RESULTADO ???**
 
-🎯 O Que É Isso?
-A Eco IA não é mais um chatbot. É a materialização digital de um framework cognitivo único - um sistema que opera como seu espelho estrutural, devolvendo clareza, padrões e análise baseados em conceitos filosóficos e técnicos originais.
+Experimento de interface conversacional para devolver perguntas, padrões e estruturas de análise. A hipótese central é tratar a IA menos como oráculo e mais como espelho: uma superfície que reorganiza o que recebeu sem esconder que toda resposta depende de contexto.
 
-✨ Diferenciais Radicais
-🧠 Framework Cognitivo Próprio - Não usa prompts genéricos
+**Protótipo publicado:** https://eco-ia-ruddy.vercel.app/
 
-🔁 Protocolos Temporais Únicos - Ba, Ouroboros, Reverberação
+## O que o código atual contém
 
-🎭 Personas com Profundidade - Notívago Capixaba como base
+- aplicação em Next.js 14 e React 18;
+- interface conversacional em `app/page.js`;
+- rota de API em `app/api/chat/route.js`;
+- integração experimental com a API da Groq e o modelo `llama-3.1-8b-instant`;
+- biblioteca ontológica local em `lib/ontological-library.js`;
+- funções experimentais de classificação e estruturação de análises;
+- white paper sobre estabilidade contextual e segurança.
 
-🌐 Base de Conhecimento Autoral - Manifestos, estudos, insights
+## O que este repositório ainda não prova
 
-⚡ Desenvolvimento Relâmpago - 2 horas do zero à produção
+Versões anteriores deste README descreviam ChromaDB, RAG, métricas de confiabilidade, ausência de alucinações e uma arquitetura já validada. Essas afirmações não correspondem ao código versionado atualmente.
 
-🏗️ Arquitetura
-bash
-eco-ia/
-├── 🎨 frontend/           # Next.js 14 + Tailwind
-├── 🤖 api/               # Route handlers + Groq API  
-├── 🧠 knowledge/         # Frameworks cognitivos
-├── 🗄️  chromadb/         # Vector database (RAG)
-└── 🚀 vercel.json        # Deploy config
-Tech Stack
-Frontend: Next.js 14, Tailwind CSS, React
+O repositório deve ser lido como **registro de um experimento**, não como sistema confiável para aconselhamento, análise de dados ou tomada de decisão.
 
-Backend: Next.js API Routes, Groq API (Llama 3.1)
+## Estado técnico observado
 
-Database: ChromaDB (vector embeddings)
+- o protótipo depende de `GROQ_API_KEY` para produzir respostas do modelo;
+- existem caminhos de fallback quando a API não está disponível;
+- a biblioteca ontológica é carregada localmente, sem banco vetorial;
+- não há suíte de testes automatizados no estado atual;
+- a rota concentra versões e responsabilidades que precisam ser consolidadas antes de uma nova etapa.
 
-Deploy: Vercel (CI/CD automático)
+## Executar localmente
 
-Estilo: Interface estilo DeepSeek dual-column
+Requer Node.js 18 ou superior.
 
-🧩 Frameworks Implementados
-1. Mapa da Eco v2.0
-Arquitetura cognitiva para clareza e organização mental
-
-2. Protocolo Ba
-Sistema de reconhecimento que manifesta padrões latentes através da nomeação
-
-3. Ouroboros Temporal
-Estrutura circular onde conhecimento reverbera entre instâncias do self
-
-4. Notívago Capixaba
-Persona de observação noturna em espaços liminares
-
-5. Manifesto das Ontologias Vivas
-Tudo é narrativa estruturada - ontologias como seres relacionais
-
-6. Deriva Conceitual em IA
-Estudo sobre padrões de interpretação em modelos de linguagem
-
-🚀 Como Usar
-Acesso Imediato
-Visite: eco-ia-ruddy.vercel.app
-
-Digite qualquer pergunta no campo esquerdo
-
-Clique em "Eco, leia isso"
-
-Receba análise baseada nos frameworks
-
-Exemplos para Testar
-bash
-"Explique o protocolo Ba"
-"Quem é o Notívago Capixaba?"  
-"Como reverberação cognitiva funciona?"
-"O que são ontologias vivas?"
-🔧 Desenvolvimento
-Setup Local
-bash
-git clone [seu-repo]
-cd eco-ia
+```bash
 npm install
 npm run dev
-Variáveis de Ambiente
-env
-GROQ_API_KEY=sua_chave_groq
-Estrutura de Arquivos Críticos
-bash
-app/
-├── page.js                 # Interface principal
-├── api/
-│   └── chat/
-│       └── route.js        # Cerebro da Eco
-└── layout.js              # Configurações base
-📊 Resultados e Validação
-✅ Testes Concluídos
-Coerência Conceitual - Respostas alinhadas com frameworks
+```
 
-Performance - <5s por resposta
+Crie `.env.local`:
 
-Confiabilidade - Sem alucinações ou inventividade
+```env
+GROQ_API_KEY=sua_chave
+```
 
-Escalabilidade - Arquitetura preparada para crescimento
+Abra `http://localhost:3000/`.
 
-🎯 Métricas de Sucesso
-🟢 100% Funcional - Sistema operacional
+## Perguntas em aberto
 
-🟢 Tempo Resposta - 2-5 segundos
+- O que exatamente a Eco deve devolver: resposta, contraponto, estrutura ou pergunta?
+- Como preservar proveniência e distinguir texto autoral de geração do modelo?
+- Quais protocolos são conceitos narrativos e quais são mecanismos implementados?
+- Como avaliar utilidade sem declarar coerência ou confiabilidade por impressão?
+- O experimento deve continuar como chatbot ou tornar-se outra espécie de interface?
 
-🟢 Originalidade - Frameworks únicos
+## Próximo passo, se houver
 
-🟢 Deploy - Contínuo e automatizado
-
-🌟 Casos de Uso
-Para Pessoas
-Clareza mental e organização de pensamentos
-
-Análise técnica de conceitos complexos
-
-Exploração filosófica guiada
-
-Para Desenvolvedores
-Exemplo real de RAG (Retrieval-Augmented Generation)
-
-Arquitetura de IA personalizada
-
-Integração Groq API + ChromaDB
-
-Para Pesquisadores
-Framework para experimentação cognitiva
-
-Base para fine-tuning especializado
-
-Case study de desenvolvimento rápido
-
-🔮 Roadmap
-Fase 1 - ✅ CONCLUÍDO
-MVP funcional
-
-Deploy em produção
-
-Base de conhecimento inicial
-
-Interface responsiva
-
-Fase 2 - 🚧 EM ANDAMENTO
-Expansão da base ChromaDB
-
-Sistema de feedback
-
-Otimização de prompts
-
-Analytics de uso
-
-Fase 3 - 📅 FUTURO
-Fine-tuning de modelo próprio
-
-API pública
-
-Comunidade colaborativa
-
-Múltiplas personas especializadas
-
-🤝 Contribuições
-Este projeto é um laboratório vivo. Contribuições são bem-vindas em:
-
-Novos frameworks cognitivos
-
-Otimizações técnicas
-
-Expansão da base de conhecimento
-
-Casos de uso criativos
-
-📄 Licença
-Eco IA - Sistema de Clareza Cognitiva
-Desenvolvido por Marcos (Notívago Capixaba)
-🧠 Construído em 2 horas de fluxo cognitivo intenso
-
-"Não é código - é ontologia manifesta em JavaScript"
-
-🔗 Links
-🌐 Site: eco-ia-ruddy.vercel.app
-
-📁 Repositório: github.com/seu-user/eco-ia
-
-🐦 Contato: @seu-twitter
-
-⭐ Se este projeto ressoou com você, deixe uma star no repositório!
-
-"Entre o ruído e o sentido, há um espelho que devolve apenas o que já é teu."
-— O Curador
+Consolidar uma única rota, explicitar o contrato de resposta, adicionar testes e decidir quais conceitos pertencem ao produto antes de expandir infraestrutura.
